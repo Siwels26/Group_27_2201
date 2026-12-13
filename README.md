@@ -19,7 +19,7 @@ The Kids Weekly Schedule Planner is a desktop application designed to help paren
 - **Parent:** Can register and log in, manage Kid Holder accounts, manage children's records, assign children to Kid Holders and manage weekly schedules.
 - **Kid Holder:** Can log in and access the children and schedules assigned to them, according to the permissions implemented in the system.
 
-## Features Done
+## Features being Developed
 
 - Splash screen with database connection check
 - Parent registration
@@ -63,7 +63,7 @@ The Kids Weekly Schedule Planner is a desktop application designed to help paren
 
 ## Screenshots
 
-Application screenshots are available in the `/screenshots` directory.
+Application screenshots will be available in the `/screenshots` directory.
 
 The screenshots demonstrate:
 - Splash Screen

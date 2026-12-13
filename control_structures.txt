@@ -1,0 +1,27 @@
+﻿KIDS WEEKLY SCHEDULE PLANNER
+CONTROL STRUCTURES
+
+1. IF...ELSE
+Used to validate user input and login credentials.
+
+2. NESTED IF
+Used to check user roles and determine access permissions.
+
+3. SELECT CASE
+Used to provide different dashboard options for Parent and KidHolder.
+
+4. FOR LOOP
+Used to process a specified number of children's records.
+
+5. FOR EACH LOOP
+Used to display and process weekly activities.
+
+6. WHILE LOOP
+Used to repeatedly process schedule records while a condition is true.
+
+7. DO WHILE LOOP
+Used to repeat an operation until a specified condition is met.
+
+APPLICATION:
+Control structures determine how the application makes decisions,
+processes information and repeats operations.
