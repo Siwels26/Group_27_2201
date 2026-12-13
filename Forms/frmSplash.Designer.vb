@@ -29,31 +29,44 @@ Partial Class frmSplash
         progressLoading = New ProgressBar()
         lblStatus = New Label()
         tmrSplash = New Timer(components)
+        pnlTopAccent = New Panel()
+        pnlBottomAccent = New Panel()
+        picSpinner = New PictureBox()
+        lblCheck = New Label()
+        lblWelcome = New Label()
+        lblVersion = New Label()
+        lblCopyright = New Label()
+        tmrAnimation = New Timer(components)
         CType(picLogo, ComponentModel.ISupportInitialize).BeginInit()
+        CType(picSpinner, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
         ' lblTitle
         ' 
-        lblTitle.AutoSize = True
         lblTitle.Font = New Font("Kristen ITC", 20.25F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        lblTitle.Location = New Point(114, 9)
+        lblTitle.ForeColor = Color.DarkSlateBlue
+        lblTitle.Location = New Point(130, 11)
         lblTitle.Name = "lblTitle"
-        lblTitle.Size = New Size(409, 36)
+        lblTitle.Size = New Size(433, 45)
         lblTitle.TabIndex = 0
         lblTitle.Text = "Kids Weekly Schedule Planner"
+        lblTitle.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' lblSubtitle
         ' 
-        lblSubtitle.AutoSize = True
-        lblSubtitle.Location = New Point(152, 154)
+        lblSubtitle.Font = New Font("Segoe UI", 10.0F)
+        lblSubtitle.ForeColor = Color.DimGray
+        lblSubtitle.Location = New Point(184, 112)
         lblSubtitle.Name = "lblSubtitle"
-        lblSubtitle.Size = New Size(230, 15)
+        lblSubtitle.Size = New Size(323, 30)
         lblSubtitle.TabIndex = 1
-        lblSubtitle.Text = vbTab & "Managing your children's weekly activities"
+        lblSubtitle.Text = "Organizing little schedules, creating happier days."
+        lblSubtitle.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' picLogo
         ' 
-        picLogo.Location = New Point(214, 67)
+        picLogo.Image = My.Resources.Resources.Kids_Weekly_Schedule_Planner
+        picLogo.Location = New Point(280, 59)
         picLogo.Name = "picLogo"
         picLogo.Size = New Size(100, 50)
         picLogo.SizeMode = PictureBoxSizeMode.Zoom
@@ -62,7 +75,7 @@ Partial Class frmSplash
         ' 
         ' progressLoading
         ' 
-        progressLoading.Location = New Point(214, 224)
+        progressLoading.Location = New Point(280, 318)
         progressLoading.MarqueeAnimationSpeed = 30
         progressLoading.Name = "progressLoading"
         progressLoading.Size = New Size(100, 23)
@@ -71,28 +84,115 @@ Partial Class frmSplash
         ' 
         ' lblStatus
         ' 
-        lblStatus.AutoSize = True
-        lblStatus.Location = New Point(183, 294)
+        lblStatus.ForeColor = Color.DimGray
+        lblStatus.Location = New Point(240, 256)
         lblStatus.Name = "lblStatus"
-        lblStatus.Size = New Size(179, 15)
+        lblStatus.Size = New Size(179, 26)
         lblStatus.TabIndex = 4
         lblStatus.Text = "Checking database connection..."
+        lblStatus.TextAlign = ContentAlignment.MiddleCenter
         ' 
         ' tmrSplash
         ' 
         tmrSplash.Interval = 1000
         ' 
+        ' pnlTopAccent
+        ' 
+        pnlTopAccent.BackColor = Color.DarkSlateBlue
+        pnlTopAccent.Dock = DockStyle.Top
+        pnlTopAccent.Location = New Point(0, 0)
+        pnlTopAccent.Name = "pnlTopAccent"
+        pnlTopAccent.Size = New Size(734, 8)
+        pnlTopAccent.TabIndex = 5
+        ' 
+        ' pnlBottomAccent
+        ' 
+        pnlBottomAccent.BackColor = Color.MediumTurquoise
+        pnlBottomAccent.Dock = DockStyle.Bottom
+        pnlBottomAccent.Location = New Point(0, 453)
+        pnlBottomAccent.Name = "pnlBottomAccent"
+        pnlBottomAccent.Size = New Size(734, 8)
+        pnlBottomAccent.TabIndex = 6
+        ' 
+        ' picSpinner
+        ' 
+        picSpinner.BackColor = Color.White
+        picSpinner.Location = New Point(222, 160)
+        picSpinner.Name = "picSpinner"
+        picSpinner.Size = New Size(70, 70)
+        picSpinner.SizeMode = PictureBoxSizeMode.CenterImage
+        picSpinner.TabIndex = 7
+        picSpinner.TabStop = False
+        ' 
+        ' lblCheck
+        ' 
+        lblCheck.Font = New Font("Segoe UI", 42.0F)
+        lblCheck.ForeColor = Color.ForestGreen
+        lblCheck.Location = New Point(339, 160)
+        lblCheck.Name = "lblCheck"
+        lblCheck.Size = New Size(80, 80)
+        lblCheck.TabIndex = 8
+        lblCheck.Text = "✓"
+        lblCheck.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblWelcome
+        ' 
+        lblWelcome.AutoSize = True
+        lblWelcome.Font = New Font("Segoe UI", 12.0F)
+        lblWelcome.ForeColor = Color.ForestGreen
+        lblWelcome.Location = New Point(199, 364)
+        lblWelcome.Name = "lblWelcome"
+        lblWelcome.Size = New Size(308, 21)
+        lblWelcome.TabIndex = 9
+        lblWelcome.Text = vbTab & "Welcome to Kids Weekly Schedule Planner!"
+        lblWelcome.TextAlign = ContentAlignment.MiddleCenter
+        lblWelcome.Visible = False
+        ' 
+        ' lblVersion
+        ' 
+        lblVersion.AutoSize = True
+        lblVersion.Font = New Font("Segoe UI", 8.0F)
+        lblVersion.ForeColor = Color.Gray
+        lblVersion.Location = New Point(10, 427)
+        lblVersion.Name = "lblVersion"
+        lblVersion.Size = New Size(72, 13)
+        lblVersion.TabIndex = 10
+        lblVersion.Text = "Version 1.0.0"
+        ' 
+        ' lblCopyright
+        ' 
+        lblCopyright.AutoSize = True
+        lblCopyright.Font = New Font("Segoe UI", 8.0F)
+        lblCopyright.ForeColor = Color.Gray
+        lblCopyright.Location = New Point(517, 427)
+        lblCopyright.Name = "lblCopyright"
+        lblCopyright.Size = New Size(200, 13)
+        lblCopyright.TabIndex = 11
+        lblCopyright.Text = "© 2026 Kids Weekly Schedule Planner"
+        ' 
+        ' tmrAnimation
+        ' 
+        tmrAnimation.Interval = 60
+        ' 
         ' frmSplash
         ' 
-        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(634, 361)
+        ClientSize = New Size(734, 461)
         ControlBox = False
+        Controls.Add(lblCopyright)
+        Controls.Add(lblVersion)
+        Controls.Add(lblWelcome)
+        Controls.Add(lblCheck)
+        Controls.Add(picSpinner)
+        Controls.Add(pnlBottomAccent)
+        Controls.Add(pnlTopAccent)
         Controls.Add(lblStatus)
         Controls.Add(progressLoading)
         Controls.Add(picLogo)
         Controls.Add(lblSubtitle)
         Controls.Add(lblTitle)
+        Font = New Font("Segoe UI", 9.0F)
         FormBorderStyle = FormBorderStyle.FixedSingle
         MaximizeBox = False
         MinimizeBox = False
@@ -100,6 +200,7 @@ Partial Class frmSplash
         StartPosition = FormStartPosition.CenterScreen
         Text = "Kids Weekly Schedule Planner"
         CType(picLogo, ComponentModel.ISupportInitialize).EndInit()
+        CType(picSpinner, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -110,5 +211,13 @@ Partial Class frmSplash
     Friend WithEvents progressLoading As ProgressBar
     Friend WithEvents lblStatus As Label
     Friend WithEvents tmrSplash As Timer
+    Friend WithEvents pnlTopAccent As Panel
+    Friend WithEvents pnlBottomAccent As Panel
+    Friend WithEvents picSpinner As PictureBox
+    Friend WithEvents lblCheck As Label
+    Friend WithEvents lblWelcome As Label
+    Friend WithEvents lblVersion As Label
+    Friend WithEvents lblCopyright As Label
+    Friend WithEvents tmrAnimation As Timer
 
 End Class

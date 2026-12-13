@@ -1,0 +1,28 @@
+﻿KIDS WEEKLY SCHEDULE PLANNER
+VARIABLES
+
+1. Integer
+Used to store user IDs and child IDs.
+
+2. String
+Used to store names, activities and user roles.
+
+3. Date
+Used to store children's dates of birth.
+
+4. TimeSpan
+Used to store activity starting and ending times.
+
+5. Boolean
+Used to store true or false values, such as registration status
+and schedule clash status.
+
+6. Nullable Integer
+Used for values that may be empty, such as an optional Parent ID.
+
+7. Constant
+Used to store fixed values, such as the application name.
+
+APPLICATION:
+Variables temporarily hold information entered by users before
+validation and storage in the MySQL database.
